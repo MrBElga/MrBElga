@@ -27,14 +27,14 @@
 
 <!-- ========================= IDENTIDADE ========================= -->
 <div align="center">
-  <a href="https://github.com/MrBElga">
+  <a href="https://portifolio-liart-seven-89.vercel.app/">
     <img src="https://mrbelga.github.io/MrBelga-ReadmeAssets/header.svg" width="100%" alt="MrBelga — Daniel Elias | Computer Scientist · Full Stack Developer"/>
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/MrBElga">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=26&duration=3200&pause=1600&color=69F539&center=true&vCenter=true&width=900&height=48&lines=Ol%C3%A1!+Sou+Daniel+Elias,+Desenvolvedor+Full+Stack;Hallo!+Ich+bin+Daniel,+Full-Stack-Entwickler;Hi!+I'm+Daniel,+Full+Stack+Developer" alt="Olá! Sou Daniel Elias, Desenvolvedor Full Stack · Hallo! Ich bin Daniel, Full-Stack-Entwickler · Hi! I'm Daniel, Full Stack Developer"/>
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&duration=3200&pause=1600&color=69F539&center=true&vCenter=true&width=900&height=48&lines=Ol%C3%A1!+Sou+Daniel+Elias,+Desenvolvedor+Full+Stack;Hallo!+Ich+bin+Daniel,+Full-Stack-Entwickler;Hi!+I'm+Daniel,+Full+Stack+Developer" alt="Olá! Sou Daniel Elias, Desenvolvedor Full Stack · Hallo! Ich bin Daniel, Full-Stack-Entwickler · Hi! I'm Daniel, Full Stack Developer"/>
   </a>
 </div>
 
@@ -50,6 +50,15 @@ $ cat foco.txt
 APIs REST · arquitetura de software · bancos de dados relacionais · integrações · IA aplicada
 stack principal: Java · Spring Boot · Node.js · TypeScript · React · PostgreSQL · Docker
 ```
+
+<p align="center">
+  <b>🌐 <a href="https://portifolio-liart-seven-89.vercel.app/">Portfólio</a></b>
+  &nbsp;·&nbsp; CV:
+  <a href="https://portifolio-liart-seven-89.vercel.app/daniel-rumin-cv-pt.pdf">PT</a> ·
+  <a href="https://portifolio-liart-seven-89.vercel.app/daniel-rumin-cv-en.pdf">EN</a> ·
+  <a href="https://portifolio-liart-seven-89.vercel.app/daniel-rumin-cv-de.pdf">DE</a>
+  &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/daniel-elias-fonseca-rumin-75656a186/">LinkedIn</a>
+</p>
 
 <!-- Protected component | Signature: SHA1-f1d2d2f924e986ac -->
 <div align="center">
@@ -129,7 +138,7 @@ $ cat experiencia.log
 2021  Bacharelado em Ciência da Computação · UNOESTE FIPP (2021–2025)
 ```
 
-<p align="center"><sub><a href="https://github.com/MrBElga?tab=repositories">ver todos os repositórios →</a></sub></p>
+<p align="center"><sub><a href="https://github.com/MrBElga?tab=repositories">ver todos os repositórios →</a> &nbsp;·&nbsp; <a href="https://portifolio-liart-seven-89.vercel.app/">detalhes no portfólio →</a></sub></p>
 
 <!-- ========================= DADOS DO GITHUB ========================= -->
 <h3 align="center"><code>&gt; github --stats</code></h3>
@@ -139,7 +148,7 @@ $ cat experiencia.log
     <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrBElga&show_icons=true&hide_border=true&cache_seconds=86400&bg_color=0d1117&title_color=69F539&icon_color=69F539&text_color=A1FFB4&ring_color=69F539&border_radius=10&custom_title=GitHub%20Stats" alt="GitHub Stats"/>
   </a>
   <a href="https://github.com/MrBElga">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrBElga&layout=compact&langs_count=8&card_width=320&hide_border=true&cache_seconds=86400&bg_color=0d1117&title_color=69F539&text_color=A1FFB4&border_radius=10&custom_title=Top%20Languages" alt="Top Languages"/>
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrBElga&layout=compact&langs_count=8&card_width=320&hide_border=true&cache_seconds=86400&bg_color=0d1117&title_color=69F539&text_color=A1FFB4&border_radius=10&hide=jupyter%20notebook,html,powershell&custom_title=Top%20Languages" alt="Top Languages"/>
   </a>
 </div>
 
@@ -181,12 +190,13 @@ $ cat experiencia.log
 
 <!-- ========================= CONTATO ========================= -->
 <div align="center">
-  <a href="https://github.com/MrBElga">
+  <a href="https://portifolio-liart-seven-89.vercel.app/">
     <img src="https://mrbelga.github.io/MrBelga-ReadmeAssets/contact-links.svg" width="100%" alt="Let's Connect!"/>
   </a>
 </div>
 
 <p align="center">
+  <a href="https://portifolio-liart-seven-89.vercel.app/"><img src="assets/badges/portfolio.svg" height="28" alt="Portfólio: projetos e CV"/></a>
   <a href="https://github.com/MrBElga"><img src="assets/badges/github.svg" height="28" alt="GitHub @MrBElga"/></a>
   <a href="https://www.linkedin.com/in/daniel-elias-fonseca-rumin-75656a186/"><img src="assets/badges/linkedin.svg" height="28" alt="LinkedIn Daniel Elias"/></a>
   <a href="mailto:mrbelga.dev@gmail.com"><img src="assets/badges/email.svg" height="28" alt="Email mrbelga.dev@gmail.com"/></a>
@@ -216,8 +226,7 @@ $ cat experiencia.log
 
 <div align="center">
   <sub>
-    🎨 <b>README Design & Protection</b> © 2024 Daniel Elias Fonseca Rumin (<a href="https://github.com/MrBElga">@MrBelga</a>)<br>
-    ⚠️ <i>Unauthorized copying breaks visual integrity and credits</i>
+    🎨 Design do README © 2024–2026 Daniel Elias Fonseca Rumin (<a href="https://github.com/MrBElga">@MrBelga</a>) · inspire-se, mas crie o seu
   </sub>
 </div>
 
